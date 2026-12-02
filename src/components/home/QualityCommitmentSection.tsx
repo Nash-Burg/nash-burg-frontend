@@ -102,23 +102,6 @@ const CateringAndEvents = () => {
             </motion.div>
           ))}
         </div>
-
-        {/* CTA Button */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          viewport={{ once: true }}
-          className="mt-12 text-center"
-        >
-          <a
-            href="/catering"
-            className="inline-flex items-center justify-center px-8 py-4 bg-your-orange hover:bg-your-orange/90 text-white rounded-full 
-              font-medium transition-all shadow-sm hover:shadow-md transform hover:-translate-y-0.5"
-          >
-            Book Your Event
-          </a>
-        </motion.div>
       </div>
     </section>
   );

@@ -16,8 +16,6 @@ If you are a developer: hi, thanks for reading. If you are here because someone 
 
 - **Home** - Photos, energy, and a reason to stay longer than five seconds  
 - **Menu** - Full spread with vegetarian flags, heat warnings, and the occasional item that will judge you if you order mild  
-- **About** - The story, the truck, the “why Katy?” energy  
-- **Catering** - For when your office or your cousin’s wedding needs trays, not tiny samples  
 - **Order** - Big friendly buttons that send people to Square and the delivery apps so nobody gets lost  
 
 We are not trying to win a minimalist yourgn award for an empty white page. We are trying to make you hungry and then hand you a link.

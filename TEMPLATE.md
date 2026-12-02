@@ -20,7 +20,6 @@ Rebuild after changing `NEXT_PUBLIC_*` values (they are inlined at build time).
 | Area | What to change |
 |------|----------------|
 | `src/data/menuData.ts` | Menu items, prices, images |
-| `src/app/about/page.tsx` | Story, team copy, long-form text |
 | `public/` assets | `favicon.ico`, logos, `Truck/`, `Food/`, `Menu_Images/` as needed |
 | `public/llms.txt` | Facts for AI crawlers - align with your real address and links |
 | `public/manifest.json` | PWA `name` / `short_name` |

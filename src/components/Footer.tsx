@@ -101,16 +101,6 @@ const Footer = () => {
                   Menu
                 </Link>
               </li>
-              <li>
-                <Link href="/catering" className="text-gray-300 hover:text-your-orange transition-colors duration-200">
-                  Catering
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="text-gray-300 hover:text-your-orange transition-colors duration-200">
-                  About Us
-                </Link>
-              </li>
             </ul>
           </div>
 

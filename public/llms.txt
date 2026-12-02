@@ -15,8 +15,6 @@
 
 - Home: https://your-site.example.com/
 - Menu: https://your-site.example.com/menu
-- About: https://your-site.example.com/about
-- Catering: https://your-site.example.com/catering
 - Order tracking: https://your-site.example.com/track
 
 ## Social

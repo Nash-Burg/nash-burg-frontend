@@ -11,9 +11,6 @@ const Navbar = () => {
   const pathname = usePathname();
   const router = useRouter();
 
-  // Check if we're on home or about page
-  const isHomeOrAbout = pathname === '/' || pathname === '/about';
-
   // Handle scroll effect
   useEffect(() => {
     const handleScroll = () => {
@@ -65,16 +62,6 @@ const Navbar = () => {
           >
             Menu
           </Link>
-          <Link 
-            href="/catering" 
-            className={`font-display font-semibold uppercase tracking-wider text-md px-2 py-1 rounded transition-colors duration-300 ${false ? 'text-your-black hover:text-your-orange' : useDarkText ? 'text-gray-900 hover:text-your-orange' : 'text-white hover:text-your-orange'} ${false ? '!text-your-black !hover:text-your-orange' : ''}`}
-            onClick={(e) => {
-              e.preventDefault();
-              handleNavClick('/catering');
-            }}
-          >
-            Catering
-          </Link>
         </nav>
 
         {/* Centered Logo/Title */}
@@ -92,19 +79,9 @@ const Navbar = () => {
           </Link>
         </div>
 
-        {/* Right Nav */}
-        <nav className="hidden md:flex items-center space-x-8 flex-1 justify-end">
-          <Link 
-            href="/about" 
-            className={`font-display font-semibold uppercase tracking-wider text-md px-2 py-1 rounded transition-colors duration-300 ${false ? 'text-your-black hover:text-your-orange' : useDarkText ? 'text-gray-900 hover:text-your-orange' : 'text-white hover:text-your-orange'} ${false ? '!text-your-black !hover:text-your-orange' : ''}`}
-            onClick={(e) => {
-              e.preventDefault();
-              handleNavClick('/about');
-            }}
-          >
-            About Us
-          </Link>
-        </nav>
+        {/* Right spacer keeps the logo centered */}
+
+        <div className="hidden md:block flex-1" />
 
         {/* Mobile Menu Button */}
         <div className="md:hidden flex items-center">
@@ -140,26 +117,6 @@ const Navbar = () => {
               }}
             >
               Menu
-            </Link>
-            <Link 
-              href="/catering" 
-              className="px-4 py-2 hover:bg-your-orange/10 rounded-md transition-colors text-your-black hover:text-your-orange"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavClick('/catering');
-              }}
-            >
-              Catering
-            </Link>
-            <Link 
-              href="/about" 
-              className="px-4 py-2 hover:bg-your-orange/10 rounded-md transition-colors text-your-black hover:text-your-orange"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavClick('/about');
-              }}
-            >
-              About Us
             </Link>
           </nav>
         </div>}
