@@ -7,14 +7,20 @@ import { Search, ChevronDown } from 'lucide-react';
 import { menuItems } from '@/data/menuData';
 import type { MenuItem } from '@/data/menuData';
 
+type GroupKey = 'burgers' | 'sides' | 'drinks';
+
+const CATEGORY_GROUPS: { key: GroupKey; label: string; emoji: string; categories: string[] }[] = [
+  { key: 'burgers', label: 'Burgers', emoji: '🍔', categories: ['Burger - Chicken', 'Burger - Smash Beef', 'Veg Burger'] },
+  { key: 'sides', label: 'Sides', emoji: '🍟', categories: ['Loaded', 'Fries & Pops', 'Tenders'] },
+  { key: 'drinks', label: 'Drinks', emoji: '🥤', categories: ['Cold Beverages', 'Soda', 'Shake It Up', 'Hot Beverages'] },
+];
+
 export default function MenuClient() {
   const [searchTerm, setSearchTerm] = useState('');
   const [openCategories, setOpenCategories] = useState<Set<string>>(new Set());
   
-  // Filter states
-  const [vegetarianOnly, setVegetarianOnly] = useState(false);
-  const [spicyOnly, setSpicyOnly] = useState(false);
-  const [under10Only, setUnder10Only] = useState(false);
+  // Group filter (null = show all categories)
+  const [activeGroup, setActiveGroup] = useState<GroupKey | null>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
   // Dynamically get categories from menu items in custom order
@@ -60,26 +66,14 @@ export default function MenuClient() {
       );
     }
     
-    // Vegetarian filter
-    if (vegetarianOnly) {
-      filtered = filtered.filter(item => item.isvegetarian);
+    // Group filter
+    if (activeGroup) {
+      const allowed = CATEGORY_GROUPS.find(g => g.key === activeGroup)?.categories ?? [];
+      filtered = filtered.filter(item => allowed.includes(item.category));
     }
-    
-    // Spicy filter
-    if (spicyOnly) {
-      filtered = filtered.filter(item => item.isspicy);
-    }
-    
-    // Under 100 filter
-    if (under10Only) {
-      filtered = filtered.filter(item => {
-        const price = parseFloat(item.price.replace(/[^\d.]/g, ''));
-        return price < 100;
-      });
-    }
-    
+
     return filtered;
-  }, [searchTerm, vegetarianOnly, spicyOnly, under10Only]);
+  }, [searchTerm, activeGroup]);
 
   // Initialize open categories when categories are available
   useEffect(() => {
@@ -117,37 +111,25 @@ export default function MenuClient() {
           {/* Filter Pills and Search Bar Row */}
           <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 mb-4">
             {/* Filter Pills - Left Side */}
-            <div className="flex flex-wrap items-center gap-2 flex-1">
-              <button
-                onClick={() => setVegetarianOnly(prev => !prev)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-                  vegetarianOnly
-                    ? 'bg-green-500 text-white shadow-md'
-                    : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                }`}
-              >
-                <span role="img" aria-label="Vegetarian">🥦</span> Vegetarian
-              </button>
-              <button
-                onClick={() => setSpicyOnly(prev => !prev)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-                  spicyOnly
-                    ? 'bg-red-500 text-white shadow-md'
-                    : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                }`}
-              >
-                <span role="img" aria-label="Spicy">🔥</span> Spicy
-              </button>
-              <button
-                onClick={() => setUnder10Only(prev => !prev)}
-                className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-                  under10Only
-                    ? 'bg-your-orange text-white shadow-md'
-                    : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                }`}
-              >
-                Under ₹100
-              </button>
+            <div className="flex flex-nowrap items-center gap-2 flex-1">
+              {CATEGORY_GROUPS.map(group => {
+                const isActive = activeGroup === group.key;
+                return (
+                  <button
+                    key={group.key}
+                    type="button"
+                    aria-pressed={isActive}
+                    onClick={() => setActiveGroup(prev => (prev === group.key ? null : group.key))}
+                    className={`whitespace-nowrap px-3 sm:px-4 py-2 rounded-full text-sm font-medium transition-colors ${
+                      isActive
+                        ? 'bg-your-orange text-white shadow-md'
+                        : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                    }`}
+                  >
+                    <span role="img" aria-hidden="true">{group.emoji}</span> {group.label}
+                  </button>
+                );
+              })}
             </div>
 
             {/* Search Bar - Right Side */}
@@ -213,9 +195,7 @@ export default function MenuClient() {
             <button
               onClick={() => {
                 setSearchTerm('');
-                setVegetarianOnly(false);
-                setSpicyOnly(false);
-                setUnder10Only(false);
+                setActiveGroup(null);
               }}
               className="mt-4 px-6 py-2 bg-your-orange text-white rounded-lg hover:bg-your-orange/90 transition-colors"
             >

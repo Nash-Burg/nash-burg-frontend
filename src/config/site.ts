@@ -12,12 +12,12 @@ function env(key: string, fallback: string): string {
 export const SITE_URL = env('NEXT_PUBLIC_SITE_URL', 'http://localhost:3000').replace(/\/$/, '');
 
 export const siteConfig = {
-  businessName: env('NEXT_PUBLIC_BUSINESS_NAME', 'Your Restaurant'),
+  businessName: env('NEXT_PUBLIC_BUSINESS_NAME', 'Nash Burg'),
   /** Used in footer wordmark split (first part, often script-style) */
-  brandWordPrimary: env('NEXT_PUBLIC_BRAND_WORD_PRIMARY', 'Your'),
+  brandWordPrimary: env('NEXT_PUBLIC_BRAND_WORD_PRIMARY', 'Nash'),
   /** Second part of footer wordmark */
-  brandWordSecondary: env('NEXT_PUBLIC_BRAND_WORD_SECONDARY', 'Brand'),
-  titleSuffix: env('NEXT_PUBLIC_TITLE_SUFFIX', 'Street Food & Catering'),
+  brandWordSecondary: env('NEXT_PUBLIC_BRAND_WORD_SECONDARY', 'Burg'),
+  titleSuffix: env('NEXT_PUBLIC_TITLE_SUFFIX', 'Burgers, Fries & Shakes'),
   description: env(
     'NEXT_PUBLIC_SITE_DESCRIPTION',
     'Replace this with a short description of your restaurant, food truck, or cafe.',
@@ -70,7 +70,7 @@ export const siteConfig = {
     tiktok: env('NEXT_PUBLIC_SOCIAL_TIKTOK', 'https://tiktok.com'),
     youtube: env('NEXT_PUBLIC_SOCIAL_YOUTUBE', 'https://youtube.com'),
   },
-  twitterCreator: env('NEXT_PUBLIC_TWITTER_CREATOR', '@yourbrand'),
+  twitterCreator: env('NEXT_PUBLIC_TWITTER_CREATOR', '@nashburg'),
   themeColor: env('NEXT_PUBLIC_THEME_COLOR', '#FF6B35'),
   /** Optional: omit from JSON-LD if unset */
   schemaRatingValue: process.env.NEXT_PUBLIC_SCHEMA_RATING_VALUE?.trim(),
