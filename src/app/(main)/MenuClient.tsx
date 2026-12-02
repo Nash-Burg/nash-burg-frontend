@@ -24,17 +24,16 @@ export default function MenuClient() {
     
     // Custom category order
     const categoryOrder = [
-      'Biryani',
-      'Breakfast', 
-      'Non-Veg Curry',
-      'Veg Curry',
-      'Indian Breads',
-      'Chaat',
-      'Snacks',
-      'Chinese Non-Veg',
-      'Chinese Veg',
-      'Drinks',
-      'Sweets'
+      'Burger - Chicken',
+      'Burger - Smash Beef',
+      'Veg Burger',
+      'Loaded',
+      'Fries & Pops',
+      'Tenders',
+      'Cold Beverages',
+      'Soda',
+      'Shake It Up',
+      'Hot Beverages'
     ];
     
     return uniqueCategories.sort((a, b) => {
@@ -71,11 +70,11 @@ export default function MenuClient() {
       filtered = filtered.filter(item => item.isspicy);
     }
     
-    // Under $10 filter
+    // Under 100 filter
     if (under10Only) {
       filtered = filtered.filter(item => {
         const price = parseFloat(item.price.replace(/[^\d.]/g, ''));
-        return price < 10;
+        return price < 100;
       });
     }
     
@@ -147,7 +146,7 @@ export default function MenuClient() {
                     : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
                 }`}
               >
-                Under $10
+                Under ₹100
               </button>
             </div>
 

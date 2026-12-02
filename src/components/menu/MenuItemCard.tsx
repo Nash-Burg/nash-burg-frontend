@@ -109,7 +109,7 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
             <div className="flex justify-between items-start">
               <h3 className="text-lg font-semibold text-gray-900 font-sans">{item.name}</h3>
               <span className="text-your-orange font-medium text-base">
-                <span className="text-your-orange">$</span>{item.price}
+                <span className="text-your-orange">₹</span>{item.price}
               </span>
             </div>
             <p className="text-gray-600 text-sm line-clamp-2 mt-1">{item.description}</p>
@@ -178,7 +178,7 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
                         className="bg-white/95 backdrop-blur-md px-4 py-2 rounded-xl shadow-2xl border border-white/40"
                       >
                         <div className="text-xs text-gray-600 font-medium uppercase tracking-wide">Price</div>
-                        <div className="text-2xl font-bold text-your-orange mt-0.5">${item.price}</div>
+                        <div className="text-2xl font-bold text-your-orange mt-0.5">₹{item.price}</div>
                       </motion.div>
                     </div>
 
