@@ -49,7 +49,9 @@ export default function BestsellerCard({
   }, []);
 
   const handleCardClick = useCallback(() => {
-    router.push('/menu');
+    const menu = document.getElementById('menu-items');
+    if (menu) menu.scrollIntoView({ behavior: 'smooth' });
+    else router.push('/');
   }, [router]);
 
   return (

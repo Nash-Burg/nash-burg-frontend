@@ -50,7 +50,7 @@ export function getStructuredDataGraph() {
     servesCuisine: siteConfig.servesCuisine,
     priceRange: '$$',
     paymentAccepted: siteConfig.paymentAccepted,
-    hasMenu: `${SITE_URL}/menu`,
+    hasMenu: SITE_URL,
     acceptsReservations: false,
     currenciesAccepted: 'USD',
     sameAs: sameAsSocial,

@@ -53,11 +53,11 @@ const Navbar = () => {
         {/* Left Nav */}
         <nav className="hidden md:flex items-center space-x-8 flex-1 justify-start">
           <Link 
-            href="/menu" 
+            href="/" 
             className={`font-display font-semibold uppercase tracking-wider text-md px-2 py-1 rounded transition-colors duration-300 ${false ? 'text-your-black hover:text-your-orange' : useDarkText ? 'text-gray-900 hover:text-your-orange' : 'text-white hover:text-your-orange'} ${false ? '!text-your-black !hover:text-your-orange' : ''}`}
             onClick={(e) => {
               e.preventDefault();
-              handleNavClick('/menu');
+              handleNavClick('/');
             }}
           >
             Menu
@@ -104,16 +104,6 @@ const Navbar = () => {
               onClick={(e) => {
                 e.preventDefault();
                 handleNavClick('/');
-              }}
-            >
-              Home
-            </Link>
-            <Link 
-              href="/menu" 
-              className="px-4 py-2 hover:bg-your-orange/10 rounded-md transition-colors text-your-black hover:text-your-orange"
-              onClick={(e) => {
-                e.preventDefault();
-                handleNavClick('/menu');
               }}
             >
               Menu

@@ -93,11 +93,6 @@ const Footer = () => {
             <ul className="space-y-3">
               <li>
                 <Link href="/" className="text-gray-300 hover:text-your-orange transition-colors duration-200">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href="/menu" className="text-gray-300 hover:text-your-orange transition-colors duration-200">
                   Menu
                 </Link>
               </li>

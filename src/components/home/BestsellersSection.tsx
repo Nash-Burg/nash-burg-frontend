@@ -1,5 +1,4 @@
-import Link from 'next/link';
-import { ChevronRight, Star } from 'lucide-react';
+'use client';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef, useState, useEffect } from 'react';
 import BestsellerCard from '@/components/BestsellerCard';
@@ -173,24 +172,6 @@ const BestsellersSection = () => {
                 </AnimatedCard>
               ))}
             </AnimatedCardGrid>
-          </motion.div>
-
-          {/* View Menu Button */}
-          <motion.div
-            variants={fadeInUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            transition={{ delay: 0.6 }}
-            className="mt-10 md:mt-12 text-center"
-          >
-            <Link
-              href="/menu"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-your-orange hover:bg-your-orange/90 text-white rounded-full font-medium transition-all shadow-sm hover:shadow-md transform hover:-translate-y-0.5 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-your-orange"
-            >
-              View Full Menu
-              <ChevronRight size={18} className="shrink-0 text-white" aria-hidden />
-            </Link>
           </motion.div>
         </div>
       </div>

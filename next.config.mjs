@@ -15,6 +15,9 @@ const nextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
   },
+  async redirects() {
+    return [{ source: '/menu', destination: '/', permanent: true }];
+  },
   webpack(config) {
     config.resolve.fallback = {
       ...config.resolve.fallback,
