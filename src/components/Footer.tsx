@@ -176,8 +176,8 @@ const Footer = () => {
         <div className="text-center mt-6 mb-2 md:mb-2">
           <Link href="/" className="inline-block">
             <h2 className="flex items-center justify-center w-[85vw] mx-auto">
-              <span className="font-samarkan text-[10vw] md:text-[12vw] text-your-orange leading-none">{siteConfig.brandWordPrimary} </span>
-              <span className="font-display text-[6vw] md:text-[8vw] font-bold ml-2 tracking-tight text-white leading-none">{siteConfig.brandWordSecondary}</span>
+              <span className="font-sans font-extrabold uppercase tracking-tight text-[10vw] md:text-[12vw] text-[#ED1C24] leading-none">{siteConfig.brandWordPrimary} </span>
+              <span className="font-sans uppercase text-[10vw] md:text-[12vw] font-extrabold ml-2 tracking-tight text-white leading-none">{siteConfig.brandWordSecondary}</span>
             </h2>
           </Link>
         </div>

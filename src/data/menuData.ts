@@ -12,26 +12,26 @@ export interface MenuItem {
 }
 
 export const menuItems: MenuItem[] = [
-  // BURGER - CHICKEN
-  { id: 1, name: 'Classic Crispy', description: 'Crispy fried chicken fillet with fresh lettuce and creamy house sauce in a soft toasted bun.', price: '99', isvegetarian: false, isspicy: false, category: 'Burger - Chicken', menu_img: '/Menu_Images/chicken-pakoda.jpg', sold_out: false },
-  { id: 2, name: 'Cheese Burger', description: 'Crispy chicken fillet topped with melted cheese, lettuce and house sauce.', price: '129', isvegetarian: false, isspicy: false, category: 'Burger - Chicken', menu_img: '/Menu_Images/chicken-65-jpg.jpg', sold_out: false },
-  { id: 3, name: 'Nash Burg Double Chin', description: 'Two crispy chicken fillets stacked with double cheese and our signature sauce. Our biggest chicken burger.', price: '149', isvegetarian: false, isspicy: false, category: 'Burger - Chicken', menu_img: '/Menu_Images/chicken-lollipop.jpeg', sold_out: false },
+  // BURGER - CRISPY CHICKEN
+  { id: 1, name: 'Classic Crispy', description: 'Crispy fried chicken fillet with fresh lettuce and creamy house sauce in a soft toasted bun.', price: '99', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-pakoda.jpg', sold_out: false },
+  { id: 2, name: 'Cheese Burger', description: 'Crispy chicken fillet topped with melted cheese, lettuce and house sauce.', price: '129', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-65-jpg.jpg', sold_out: false },
+  { id: 3, name: 'Nash Burg Double Chin', description: 'Two crispy chicken fillets stacked with double cheese and our signature sauce. Our biggest chicken burger.', price: '149', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-lollipop.jpeg', sold_out: false },
   // BURGER - SMASH BEEF
-  { id: 4, name: 'Classic Smash Beef', description: 'Juicy smashed beef patty seared crisp on the edges, with pickles, onions and house sauce.', price: '119', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/mutton-curry.jpg', sold_out: false },
-  { id: 5, name: 'Cheese Smash', description: 'Smashed beef patty with melted cheese, pickles and house sauce in a toasted bun.', price: '139', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/chicken-wings.jpg', sold_out: false },
-  { id: 6, name: 'Nash Burg Double Chin Smash', description: 'Two smashed beef patties with double cheese and our signature sauce. Our biggest beef burger.', price: '159', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/chilli-chiken.jpg', sold_out: false },
+  { id: 4, name: 'Classic Smash Beef', description: 'Juicy smashed beef patty seared crisp on the edges, with cheese, pickles and house sauce.', price: '119', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/mutton-curry.jpg', sold_out: false },
+  { id: 5, name: 'Cheese Smash', description: 'Double smashed beef patty with melted cheese, pickles and house sauce in a toasted bun.', price: '139', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/chicken-wings.jpg', sold_out: false },
+  { id: 6, name: 'Nash Burg Double Chin Smash', description: 'Stacked smashed beef patties with double cheese and our signature sauce. Our biggest beef burger.', price: '159', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/chilli-chiken.jpg', sold_out: false },
   // VEG BURGER
   { id: 7, name: 'Veg Cheese Burger', description: 'Crispy veg patty with melted cheese, fresh lettuce and creamy sauce in a soft bun.', price: '99', isvegetarian: true, isspicy: false, category: 'Veg Burger', menu_img: '/Menu_Images/gobi-65.jpg', sold_out: false },
-  // LOADED
-  { id: 8, name: 'Cheesy Loaded Fries', description: 'Golden fries smothered in hot cheese sauce and finished with toppings.', price: '169', isvegetarian: true, isspicy: false, category: 'Loaded', menu_img: '/Menu_Images/chilli-paneer.jpg', sold_out: false },
-  { id: 9, name: 'Spicy Loaded Fries', description: 'Golden fries loaded with cheese sauce and a spicy seasoning kick.', price: '169', isvegetarian: true, isspicy: true, category: 'Loaded', menu_img: '/Menu_Images/paneer-manchurian.jpg', sold_out: false },
-  // FRIES & POPS
-  { id: 10, name: 'Normal Fries', description: 'Classic golden fries, crisp outside and fluffy inside, lightly salted.', price: '60', isvegetarian: true, isspicy: false, category: 'Fries & Pops', menu_img: '/Menu_Images/mirchi-bajji.jpg', sold_out: false },
-  { id: 11, name: 'Periperi Fries', description: 'Crispy fries tossed in tangy, spicy peri peri seasoning.', price: '70', isvegetarian: true, isspicy: true, category: 'Fries & Pops', menu_img: '/Menu_Images/palak-pakoda.jpg', sold_out: false },
-  { id: 12, name: 'Nuggets (5 pcs)', description: 'Five crunchy chicken nuggets, served hot with dip.', price: '80', isvegetarian: false, isspicy: false, category: 'Fries & Pops', menu_img: '/Menu_Images/chicken-manchurian.jpg', sold_out: false },
-  // TENDERS
-  { id: 13, name: 'Normal Tender (4 pcs)', description: 'Four crispy chicken tenders, juicy inside with a golden crunchy coating.', price: '99', isvegetarian: false, isspicy: false, category: 'Tenders', menu_img: '/Menu_Images/chicken-samosa.jpg', sold_out: false },
-  { id: 14, name: 'Thai Honey Tender', description: 'Crispy chicken tenders tossed in a sweet and tangy Thai honey glaze.', price: '119', isvegetarian: false, isspicy: false, category: 'Tenders', menu_img: '/Menu_Images/chicken-fried-rice.jpg', sold_out: false },
+  // POPS
+  { id: 8, name: 'Kung Fu Pops Cheesy', description: 'Crunchy bite-sized pops tossed in a rich, cheesy sauce.', price: '169', isvegetarian: false, isspicy: false, category: 'Pops', menu_img: '/Menu_Images/chilli-paneer.jpg', sold_out: false },
+  { id: 9, name: 'Kung Fu Pops Spicy', description: 'Crunchy bite-sized pops tossed in a fiery, spicy sauce.', price: '169', isvegetarian: false, isspicy: true, category: 'Pops', menu_img: '/Menu_Images/paneer-manchurian.jpg', sold_out: false },
+  // FRIES
+  { id: 10, name: 'Normal Fries', description: 'Classic golden fries, crisp outside and fluffy inside, lightly salted.', price: '60', isvegetarian: true, isspicy: false, category: 'Fries', menu_img: '/Menu_Images/mirchi-bajji.jpg', sold_out: false },
+  { id: 11, name: 'Periperi Fries', description: 'Crispy fries tossed in tangy, spicy peri peri seasoning.', price: '70', isvegetarian: true, isspicy: true, category: 'Fries', menu_img: '/Menu_Images/palak-pakoda.jpg', sold_out: false },
+  { id: 12, name: 'Nuggets (5 pcs)', description: 'Five crunchy chicken nuggets, served hot with dip.', price: '80', isvegetarian: false, isspicy: false, category: 'Fries', menu_img: '/Menu_Images/chicken-manchurian.jpg', sold_out: false },
+  // WRAP
+  { id: 13, name: 'Tacos', description: 'Crisp taco shells filled with seasoned chicken, fresh veggies and sauce.', price: '119', isvegetarian: false, isspicy: false, category: 'Wrap', menu_img: '/Menu_Images/chicken-samosa.jpg', sold_out: false },
+  { id: 14, name: 'Crispy Chicken Wraps', description: 'Soft wrap filled with crispy chicken, crunchy veggies and creamy sauce.', price: '119', isvegetarian: false, isspicy: false, category: 'Wrap', menu_img: '/Menu_Images/chicken-tikka-masala.jpg', sold_out: false },
   // COLD BEVERAGES
   { id: 15, name: 'Virgin Mojito', description: 'Cooling mint and lime over ice with a fizzy finish. Non-alcoholic.', price: '79', isvegetarian: true, isspicy: false, category: 'Cold Beverages', menu_img: '/Menu_Images/limca.jpg', sold_out: false },
   { id: 16, name: 'Blue Ocean', description: 'Bright blue citrus cooler with a refreshing, lightly sweet taste.', price: '79', isvegetarian: true, isspicy: false, category: 'Cold Beverages', menu_img: '/Menu_Images/sprite.webp', sold_out: false },
@@ -44,9 +44,11 @@ export const menuItems: MenuItem[] = [
   { id: 22, name: 'Pacha Mango', description: 'Fizzy soda with tangy raw green mango flavor.', price: '59', isvegetarian: true, isspicy: false, category: 'Soda', menu_img: '/Menu_Images/frooti.jpg', sold_out: false },
   { id: 23, name: 'Blueberry', description: 'Fizzy soda with sweet blueberry flavor.', price: '59', isvegetarian: true, isspicy: false, category: 'Soda', menu_img: '/Menu_Images/limca.jpg', sold_out: false },
   // SHAKE IT UP
-  { id: 24, name: 'Avocado', description: 'Thick, creamy avocado shake blended with milk.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/mango-lassi.jpg', sold_out: false },
-  { id: 25, name: 'Chikku', description: 'Creamy sapota (chikku) milkshake, naturally sweet and smooth.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/lassi.jpg', sold_out: false },
-  { id: 26, name: 'Cold Coffee', description: 'Chilled blended coffee with milk, smooth and lightly sweet.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/tea.webp', sold_out: false },
+  { id: 24, name: 'Kitkat', description: 'Thick, creamy milkshake blended with KitKat chocolate pieces.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/lassi.jpg', sold_out: false },
+  { id: 25, name: 'Oreo', description: 'Creamy milkshake blended with crushed Oreo cookies.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/mango-lassi.jpg', sold_out: false },
+  { id: 26, name: 'Avocado', description: 'Thick, creamy avocado shake blended with milk.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/sambhar.jpg', sold_out: false },
+  { id: 27, name: 'Chikku', description: 'Creamy sapota (chikku) milkshake, naturally sweet and smooth.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/sheer-khurma.jpg', sold_out: false },
+  { id: 28, name: 'Cold Coffee', description: 'Chilled blended coffee with milk, smooth and lightly sweet.', price: '79', isvegetarian: true, isspicy: false, category: 'Shake It Up', menu_img: '/Menu_Images/tea.webp', sold_out: false },
   // HOT BEVERAGES
-  { id: 27, name: 'Coffee', description: 'Hot, freshly brewed coffee with milk.', price: '30', isvegetarian: true, isspicy: false, category: 'Hot Beverages', menu_img: '/Menu_Images/tea.webp', sold_out: false },
+  { id: 29, name: 'Latte', description: 'Hot espresso with steamed milk and a light layer of foam.', price: '30', isvegetarian: true, isspicy: false, category: 'Hot Beverages', menu_img: '/Menu_Images/tea.webp', sold_out: false },
 ];

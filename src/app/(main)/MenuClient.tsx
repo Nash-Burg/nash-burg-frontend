@@ -10,8 +10,8 @@ import type { MenuItem } from '@/data/menuData';
 type GroupKey = 'burgers' | 'sides' | 'drinks';
 
 const CATEGORY_GROUPS: { key: GroupKey; label: string; emoji: string; categories: string[] }[] = [
-  { key: 'burgers', label: 'Burgers', emoji: '🍔', categories: ['Burger - Chicken', 'Burger - Smash Beef', 'Veg Burger'] },
-  { key: 'sides', label: 'Sides', emoji: '🍟', categories: ['Loaded', 'Fries & Pops', 'Tenders'] },
+  { key: 'burgers', label: 'Burgers', emoji: '🍔', categories: ['Burger - Crispy Chicken', 'Burger - Smash Beef', 'Veg Burger'] },
+  { key: 'sides', label: 'Sides', emoji: '🍟', categories: ['Pops', 'Fries', 'Wrap'] },
   { key: 'drinks', label: 'Drinks', emoji: '🥤', categories: ['Cold Beverages', 'Soda', 'Shake It Up', 'Hot Beverages'] },
 ];
 
@@ -30,12 +30,12 @@ export default function MenuClient() {
     
     // Custom category order
     const categoryOrder = [
-      'Burger - Chicken',
+      'Burger - Crispy Chicken',
       'Burger - Smash Beef',
       'Veg Burger',
-      'Loaded',
-      'Fries & Pops',
-      'Tenders',
+      'Pops',
+      'Fries',
+      'Wrap',
       'Cold Beverages',
       'Soda',
       'Shake It Up',
