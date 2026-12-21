@@ -13,9 +13,9 @@ export interface MenuItem {
 
 export const menuItems: MenuItem[] = [
   // BURGER - CRISPY CHICKEN
-  { id: 1, name: 'Classic Crispy', description: 'Crispy fried chicken fillet with fresh lettuce and creamy house sauce in a soft toasted bun.', price: '99', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-pakoda.jpg', sold_out: false },
-  { id: 2, name: 'Cheese Burger', description: 'Crispy chicken fillet topped with melted cheese, lettuce and house sauce.', price: '129', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-65-jpg.jpg', sold_out: false },
-  { id: 3, name: 'Nash Burg Double Chin', description: 'Two crispy chicken fillets stacked with double cheese and our signature sauce. Our biggest chicken burger.', price: '149', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/chicken-lollipop.jpeg', sold_out: false },
+  { id: 1, name: 'Classic Crispy', description: 'Crispy fried chicken fillet with fresh lettuce and creamy house sauce in a soft toasted bun.', price: '99', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/classic-crispy.jpeg', sold_out: false },
+  { id: 2, name: 'Cheese Burger', description: 'Crispy chicken fillet topped with melted cheese, lettuce and house sauce.', price: '129', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/cheese-burger.jpeg', sold_out: false },
+  { id: 3, name: 'Nash Burg Double Chin', description: 'Two crispy chicken fillets stacked with double cheese and our signature sauce. Our biggest chicken burger.', price: '149', isvegetarian: false, isspicy: false, category: 'Burger - Crispy Chicken', menu_img: '/Menu_Images/nash-burg-double-chin.jpeg', sold_out: false },
   // BURGER - SMASH BEEF
   { id: 4, name: 'Classic Smash Beef', description: 'Juicy smashed beef patty seared crisp on the edges, with cheese, pickles and house sauce.', price: '119', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/mutton-curry.jpg', sold_out: false },
   { id: 5, name: 'Cheese Smash', description: 'Double smashed beef patty with melted cheese, pickles and house sauce in a toasted bun.', price: '139', isvegetarian: false, isspicy: false, category: 'Burger - Smash Beef', menu_img: '/Menu_Images/chicken-wings.jpg', sold_out: false },
