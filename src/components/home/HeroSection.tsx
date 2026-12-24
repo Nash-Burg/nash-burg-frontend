@@ -43,7 +43,7 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-white/5 animate-pulse-subtle pointer-events-none" />
         <img
           src="/Truck/truck-3.jpg"
-          alt="Nash Burg Food Truck"
+          alt="Nash Burg"
           className="object-cover w-full h-full absolute inset-0"
         />
       </motion.div>

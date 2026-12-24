@@ -16,7 +16,7 @@ export function getStructuredDataGraph() {
     image: [
       `${SITE_URL}/Truck/truck-4.jpg`,
       `${SITE_URL}/Truck/truck-3.jpg`,
-      `${SITE_URL}/Food/foodtable.webp`,
+      `${SITE_URL}/Food/menu-head-table.jpg`,
     ],
     url: SITE_URL,
     telephone: siteConfig.phoneE164,

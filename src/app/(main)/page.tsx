@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     images: [
       {
-        url: `${SITE_URL}/Food/foodtable.webp`,
+        url: `${SITE_URL}/Food/menu-head-table.jpg`,
         width: 1200,
         height: 630,
         alt: `Menu - ${siteConfig.businessName}`,

@@ -49,7 +49,7 @@ export const metadata: Metadata = {
         alt: `${siteConfig.businessName} - food`,
       },
       {
-        url: `${SITE_URL}/Food/foodtable.webp`,
+        url: `${SITE_URL}/Food/menu-hero-unsplash.jpg`,
         width: 1200,
         height: 630,
         alt: `Menu and food at ${siteConfig.businessName}`,

@@ -29,10 +29,10 @@ const MenuHeader = () => {
       >
         <div className="absolute inset-0 bg-black/40 z-10"></div>
         <img
-          src="/Food/foodtable.webp"
-          alt="Nash Burg Food Table"
+          src="/Food/menu-head-table.jpg"
+          alt="Nash Burg cheeseburger with french fries and a cold drink"
           className="transform-gpu object-cover absolute inset-0 w-full h-full"
-          style={{ objectFit: 'cover', width: '100%', height: '100%' }}
+          style={{ objectFit: 'cover', objectPosition: 'center 65%', width: '100%', height: '100%' }}
         />
       </motion.div>
 
