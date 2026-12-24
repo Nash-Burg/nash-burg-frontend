@@ -24,34 +24,30 @@ const BestsellersSection = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  // Sample bestsellers data with itemIds
+  // Bestsellers (keep in sync with src/data/menuData.ts)
   const bestsellers = [{
-    id: 1, // Chicken Biryani
-    title: 'Chicken Dum Biryani',
-    description: 'Fragrant basmati rice cooked with tender chicken, aromatic spices, and herbs.',
-    price: '$11.99',
-    imageSrc: '/Menu_Images/chicken-dum-biryani.jpg',
-    isSpecial: true,
-    itemId: 1, // Chicken Dum Biryani
-    isBold: true
+    id: 4,
+    title: 'Classic Smash Beef',
+    description: 'Juicy smashed beef patty seared crisp on the edges, with cheese, pickles and house sauce.',
+    price: '₹119',
+    imageSrc: '/Menu_Images/classic-smash-beef.jpeg',
+    category: 'Burger - Smash Beef'
   }, {
-    id: 3, // Butter Chicken
-    title: 'Butter Chicken',
-    description: 'Tender chicken pieces in a creamy, tomato-based curry with a hint of butter.',
-    price: '$11.99',
-    imageSrc: '/Menu_Images/butter-chicken.jpg',
-    itemId: 8, // Butter Chicken
-    isBold: true
+    id: 9,
+    title: 'Kung Fu Pops Spicy',
+    description: 'Crunchy bite-sized pops tossed in a fiery, spicy sauce.',
+    price: '₹169',
+    imageSrc: '/Menu_Images/gobi-65.jpg',
+    isSpicy: true,
+    category: 'Pops'
   }, {
-    id: 12, // Aloo Samosa
-    title: 'Aloo Samosa',
-    description: 'Crispy pastry triangles filled with spiced potatoes, peas, and vegetables.',
-    price: '$4.99',
-    imageSrc: '/Menu_Images/aloo-samosa.jpeg',
-    itemId: 24, // Aloo Samosa
-    isBold: true
+    id: 6,
+    title: 'Nash Burg Double Chin Smash',
+    description: 'Stacked smashed beef patties with double cheese and our signature sauce. Our biggest beef burger.',
+    price: '₹159',
+    imageSrc: '/Menu_Images/double-chin-smash.jpeg',
+    category: 'Burger - Smash Beef'
   }];
-
   return (
     <section 
       ref={sectionRef}
@@ -137,8 +133,8 @@ const BestsellersSection = () => {
               viewport={{ once: true }}
               className="text-base md:text-lg text-gray-600 max-w-2xl mx-auto mt-4 leading-relaxed"
             >
-              Try our crowd favorites, featuring our signature biryanis and flavorful curries 
-              that have made us a local favorite.
+              Try our crowd favorites, featuring our signature smash burgers and
+              crunchy pops that keep customers coming back.
             </motion.p>
           </motion.div>
 
