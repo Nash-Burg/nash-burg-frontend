@@ -252,17 +252,17 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
                 </div>
 
                 {/* Order Now - Primary CTA */}
-                <div className="mb-3">
-                  <div className="bg-gradient-to-br from-your-orange via-orange-500 to-orange-600 rounded-lg p-3 text-center relative overflow-hidden group">
+                {/* <div className="mb-3">
+                  <div className="bg-gradient-to-br from-your-orange via-orange-500 to-orange-600 rounded-lg p-3 text-center relative overflow-hidden group"> */}
                     {/* Animated Background Pattern */}
-                    <div className="absolute inset-0 opacity-10">
+                    {/* <div className="absolute inset-0 opacity-10">
                       <div className="absolute inset-0" style={{
                         backgroundImage: `radial-gradient(circle at 2px 2px, white 1px, transparent 0)`,
                         backgroundSize: '40px 40px'
                       }}></div>
-                    </div>
+                    </div> */}
                     
-                    <div className="relative z-10">
+                    {/* <div className="relative z-10">
                       <h3 className="text-base font-bold text-white mb-1">Ready to Order?</h3>
                       <p className="text-white/95 mb-2 text-xs">Place your order now through our secure Square ordering system</p>
                       
@@ -276,12 +276,12 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
                         Order on Square
                         <ExternalLink className="w-3.5 h-3.5" />
                       </a>
-                    </div>
-                  </div>
-                </div>
+                    </div> */}
+                  {/* </div>
+                </div> */}
 
                 {/* Delivery Partners */}
-                <div>
+                {/* <div>
                   <h3 className="text-xs font-semibold text-gray-900 mb-1.5 text-center">Also Available on Delivery Apps</h3>
                   <div className="grid grid-cols-3 gap-1.5">
                     <a
@@ -341,7 +341,7 @@ export default function MenuItemCard({ item }: MenuItemCardProps) {
                       </div>
                     </a>
                   </div>
-                </div>
+                </div> */}
               </div>
 
               {/* Footer */}
