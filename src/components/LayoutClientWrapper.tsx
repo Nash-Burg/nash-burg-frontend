@@ -6,7 +6,7 @@ import Analytics from '@/components/Analytics';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import PageTransitionWrapper from '@/components/PageTransitionWrapper';
-import OrderNowButton from '@/components/OrderNowButton';
+// import OrderNowButton from '@/components/OrderNowButton'; // Temporarily disabled
 
 export default function LayoutClientWrapper({ children }: { children: React.ReactNode }) {
   return (
@@ -18,7 +18,7 @@ export default function LayoutClientWrapper({ children }: { children: React.Reac
         {children}
       </PageTransitionWrapper>
       <Footer />
-      <OrderNowButton />
+      {/* <OrderNowButton /> */}
     </>
   );
 } 

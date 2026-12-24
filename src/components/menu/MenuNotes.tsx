@@ -3,7 +3,7 @@ const MenuNotes = () => {
   return (
     <section className="bg-your-cream py-12">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-1 gap-8 max-w-2xl mx-auto">
           {/* Menu Notes Card */}
           <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
             <div className="flex justify-center items-center gap-3 mb-4">
@@ -44,7 +44,7 @@ const MenuNotes = () => {
             </ul>
           </div>
 
-          {/* Order Online Card */}
+          {/* Online Ordering card - temporarily disabled
           <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-100">
             <div className="flex justify-center items-center gap-3 mb-4">
               <div className="flex flex-col items-center gap-1">
@@ -121,6 +121,7 @@ const MenuNotes = () => {
               </a>
             </div>
           </div>
+          */}
         </div>
       </div>
     </section>

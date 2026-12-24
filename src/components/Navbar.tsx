@@ -76,7 +76,7 @@ const Navbar = () => {
           >
             <img src="/logo.jpeg" alt="" width={44} height={44} className="h-10 w-10 md:h-11 md:w-11 rounded-full object-cover mr-2" />
             <span className="font-sans text-2xl font-extrabold uppercase tracking-tight text-[#ED1C24]">{siteConfig.brandWordPrimary}</span>
-            <span className={`font-sans text-2xl font-extrabold uppercase ml-1.5 tracking-tight transition-colors duration-300 ${false ? 'text-your-black' : useDarkText ? 'text-gray-900' : 'text-white'} ${false ? '!text-your-black' : ''}`}>{siteConfig.brandWordSecondary}</span>
+            <span className={`font-sans text-2xl font-extrabold uppercase ml-1.5 tracking-tight transition-colors duration-300 ${false ? 'text-your-black' : useDarkText ? 'text-gray-900' : 'text-[#F4E4A8]'} ${false ? '!text-your-black' : ''}`}>{siteConfig.brandWordSecondary}</span>
           </Link>
         </div>
 

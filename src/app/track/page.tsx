@@ -54,6 +54,7 @@ export default function TrackOrderPage() {
             >
               {siteConfig.phoneDisplay}
             </a>
+            {/* Email - temporarily disabled
             {' '}or{' '}
             <a
               href={`mailto:${siteConfig.emailContact}`}
@@ -61,6 +62,7 @@ export default function TrackOrderPage() {
             >
               {siteConfig.emailContact}
             </a>
+            */}
           </p>
         </div>
       </motion.div>

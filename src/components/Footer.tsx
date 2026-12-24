@@ -54,8 +54,8 @@ const Footer = () => {
 
   return <footer className="bg-your-black text-white pt-12 pb-2">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
-          {/* Logo and Description */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+          {/* Newsletter - temporarily disabled
           <div className="space-y-4">
             <div className="max-w-xs space-y-2">
               <p className="text-gray-300">
@@ -87,6 +87,7 @@ const Footer = () => {
             </div>
           </div>
 
+          */}
           {/* Quick Links */}
           <div>
             <h3 className="text-lg font-display font-medium mb-4 text-your-orange">Quick Links</h3>
@@ -114,10 +115,12 @@ const Footer = () => {
                   {siteConfig.addressDisplay}
                 </a>
               </li>
+              {/* Email - temporarily disabled
               <li className="flex items-center">
                 <Mail size={18} className="text-your-orange mr-2 flex-shrink-0" />
                 <a href={`mailto:${siteConfig.emailContact}`} className="hover:text-your-orange transition-colors">{siteConfig.emailContact}</a>
               </li>
+              */}
               <li className="flex items-center">
                 <svg 
                   xmlns="http://www.w3.org/2000/svg" 
@@ -155,6 +158,7 @@ const Footer = () => {
                 <a href={siteConfig.social.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-your-orange transition-colors" aria-label="Instagram">
                   <Instagram size={20} />
                 </a>
+                {/* Other social links - temporarily disabled
                 <a href={siteConfig.social.facebook} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-your-orange transition-colors" aria-label="Facebook">
                   <Facebook size={20} />
                 </a>
@@ -169,6 +173,7 @@ const Footer = () => {
                 <a href={siteConfig.social.youtube} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-your-orange transition-colors" aria-label="YouTube">
                   <Youtube size={20} />
                 </a>
+                */}
             </div>
           </div>
         </div>
@@ -177,12 +182,12 @@ const Footer = () => {
           <Link href="/" className="inline-block">
             <h2 className="flex items-center justify-center w-[85vw] mx-auto">
               <span className="font-sans font-extrabold uppercase tracking-tight text-[10vw] md:text-[12vw] text-[#ED1C24] leading-none">{siteConfig.brandWordPrimary} </span>
-              <span className="font-sans uppercase text-[10vw] md:text-[12vw] font-extrabold ml-2 tracking-tight text-white leading-none">{siteConfig.brandWordSecondary}</span>
+              <span className="font-sans uppercase text-[10vw] md:text-[12vw] font-extrabold ml-2 tracking-tight text-[#F4E4A8] leading-none">{siteConfig.brandWordSecondary}</span>
             </h2>
           </Link>
         </div>
         <div className="border-t border-gray-800 mt-1 pt-2 pb-4 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
-          <p className="mb-1 md:mb-0">designed by <a href="https://sol3studio.com" target="_blank" rel="noopener noreferrer" className="text-your-orange hover:text-white transition-colors">Sol3 Studio</a></p>
+          <p className="mb-1 md:mb-0">designed by <span className="text-your-orange">Nibras Khasim</span></p>
           <p>© {currentYear} {siteConfig.businessName}. All rights reserved.</p>
         </div>
       </div>
